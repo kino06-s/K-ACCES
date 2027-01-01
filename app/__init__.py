@@ -1,0 +1,1 @@
+"""Package applicatif K-ACCES."""
